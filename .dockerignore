@@ -1,0 +1,12 @@
+.venv
+.env
+secrets
+.git
+.pytest_cache
+__pycache__
+eval/results
+tests
+docs
+*.md
+!prompts/*.md
+!data/*.md

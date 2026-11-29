@@ -1,0 +1,13 @@
+# Runtime
+google-genai==3.6.1
+gspread==6.2.1
+google-auth==2.63.1
+pydantic==2.14.4
+httpx==0.29.0
+APScheduler==3.11.3
+python-dotenv==1.2.4
+pandas==3.1.1
+tzdata==2026.6
+
+# Tests
+pytest==9.2.0

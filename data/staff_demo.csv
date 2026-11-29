@@ -1,0 +1,9 @@
+category,name,zalo_chat_id,is_manager
+manager,Quản lý,,TRUE
+housekeeping,Lan,,FALSE
+maintenance,Minh,,FALSE
+cleanliness_pests,Lan,,FALSE
+kitchen_amenities,Lan,,FALSE
+noise,Lễ tân,,FALSE
+information_request,Lễ tân,,FALSE
+other,Lễ tân,,FALSE
